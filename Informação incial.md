@@ -1,1 +1,1 @@
-Welcome to the RepositorioTeste wiki!
+Iniciando o teste de repositório utilizando o Github.
